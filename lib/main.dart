@@ -43,7 +43,7 @@ class _MyHomePageState extends State<MyHomePage> {
       body: Container(
         color: bgColor,
         child: Center(
-          child: Container(
+          child: SizedBox(
             width: 300,
             child: Padding(
               padding: EdgeInsets.all(21),
@@ -140,7 +140,7 @@ class _MyHomePageState extends State<MyHomePage> {
                       },
                       child: Text(
                         'Calculate',
-                        style: TextStyle(color: Colors.blueAccent),
+                        style: TextStyle(color: Colors.white),
                       )),
                   SizedBox(
                     height: 12,
